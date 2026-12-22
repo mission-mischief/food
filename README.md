@@ -6,7 +6,7 @@ Covers fast food, diners, and grocery stores across the US.
 
 **Live data:** https://mission-mischief.github.io/food/data/food.json
 
-**Records:** <!-- RECORD_COUNT_START -->90141<!-- RECORD_COUNT_END -->
+**Records:** <!-- RECORD_COUNT_START -->90102<!-- RECORD_COUNT_END -->
 
 ---
 
